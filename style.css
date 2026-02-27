@@ -1,0 +1,246 @@
+/* ==============================
+   GLOBAL STYLES
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #af6a6a;
+    color: #000000;
+    line-height: 1.6;
+}
+
+.profile-pic {
+    width: 200px !important;
+    height: 200px !important;
+    border-radius: 50% !important;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+}
+/* ==============================
+   NAVIGATION
+============================== */
+
+nav {
+    background-color: #01000b;
+    padding: 15px 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #4d08ef;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #cccccc;
+}
+
+/* ==============================
+   MAIN SECTION
+============================== */
+
+section {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+section h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* ==============================
+   BUTTON STYLE
+============================== */
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #000000;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    background-color: #01010b;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 50px;
+}
+
+/* =========================
+   SLIDER STYLE
+========================= */
+
+.slider-container {
+    position: relative;
+    width: 80%;
+    max-width: 800px;
+    margin: 40px auto;
+    overflow: hidden;
+    border: 3px solid black;
+    border-radius: 10px;
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slider img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Buttons */
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgb(17, 35, 226);
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+.prev:hover, .next:hover {
+    background-color: #444;
+} 
+
+/* ============================= */
+/* MUSIC SECTION */
+/* ============================= */
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+    background: #111;
+    color: white;
+}
+
+section h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+section p {
+    color: #ccc;
+    margin-bottom: 40px;
+}
+
+/* ============================= */
+/* SLIDER CONTAINER */
+/* ============================= */
+
+.slider-container {
+    position: relative;
+    width: 85%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.6s ease-in-out;
+}
+
+/* ============================= */
+/* MUSIC BOX STYLE */
+/* ============================= */
+
+.slide {
+    min-width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.slide video {
+    width: 80%;
+    max-width: 700px;
+    border-radius: 20px;
+    padding: 10px;
+    background: #1c1c1c;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Hover Animation */
+.slide video:hover {
+    transform: scale(1.03);
+    box-shadow: 0 15px 40px rgba(255,255,255,0.2);
+}
+
+/* ============================= */
+/* BUTTON STYLE */
+/* ============================= */
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: black;
+    color: white;
+    border: 2px solid white;
+    padding: 12px 15px;
+    cursor: pointer;
+    font-size: 22px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.prev:hover, .next:hover {
+    background: white;
+    color: black;
+}
