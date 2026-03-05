@@ -1,246 +1,256 @@
 /* ==============================
-   GLOBAL STYLES
-============================== */
+    GLOBAL STYLE
+================================ */
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html, body {
+    height: 100%;
+    scroll-behavior: smooth;
 }
 
 body {
-    background-color: #af6a6a;
-    color: #000000;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #f1f5f9;
     line-height: 1.6;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
-.profile-pic {
-    width: 200px !important;
-    height: 200px !important;
-    border-radius: 50% !important;
-    object-fit: cover;
-    display: block;
-    margin: 20px auto;
+main {
+    flex: 1;
 }
+
+section {
+    padding: 90px 10%;
+    text-align: center;
+}
+
 /* ==============================
-   NAVIGATION
-============================== */
+    NAVIGATION
+================================ */
 
 nav {
-    background-color: #01000b;
-    padding: 15px 0;
-    text-align: center;
+    background-color: #1e293b;
+    padding: 18px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav h2 {
+    color: #38bdf8;
+    font-weight: bold;
 }
 
 nav ul {
     list-style: none;
-}
-
-nav ul li {
-    display: inline;
-    margin: 0 20px;
+    display: flex;
+    gap: 30px;
 }
 
 nav ul li a {
-    color: #4d08ef;
     text-decoration: none;
-    font-size: 18px;
-    font-weight: bold;
+    color: #f1f5f9;
+    font-weight: 500;
     transition: 0.3s;
 }
 
 nav ul li a:hover {
-    color: #cccccc;
+    color: #e6ebee;
+    transform: scale(1.05);
 }
 
 /* ==============================
-   MAIN SECTION
-============================== */
+    PROFILE SECTION
+================================ */
 
-section {
-    text-align: center;
-    padding: 100px 20px;
+.profile-section {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
-section h1 {
-    font-size: 40px;
+.profile-pic {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #38bdf8;
     margin-bottom: 20px;
-}
-
-section p {
-    font-size: 18px;
-    margin-bottom: 30px;
-}
-
-/* ==============================
-   BUTTON STYLE
-============================== */
-
-.btn {
-    display: inline-block;
-    padding: 12px 25px;
-    background-color: #000000;
-    color: #ffffff;
-    text-decoration: none;
-    font-weight: bold;
-    border: 2px solid #000000;
     transition: 0.3s;
 }
 
-.btn:hover {
-    background-color: #ffffff;
-    color: #000000;
+.profile-pic:hover {
+    transform: scale(1.05);
+}
+
+.profile-section h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+
+.profile-section p {
+    font-size: 18px;
+    color: #94a3b8;
 }
 
 /* ==============================
-   FOOTER
-============================== */
+    TEXT SECTIONS
+================================ */
+
+section h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+section p {
+    max-width: 700px;
+    margin: 0 auto 15px;
+    font-size: 18px;
+    color: #94a3b8;
+}
+
+section p strong {
+    color: #f1f5f9;
+}
+
+/* ==============================
+    FOOTER
+================================ */
 
 footer {
-    background-color: #01010b;
-    color: #ffffff;
+    background-color: #1e293b;
+    padding: 18px 0;
     text-align: center;
-    padding: 15px 0;
-    margin-top: 50px;
+    border-top: 1px solid #334155;
 }
 
-/* =========================
-   SLIDER STYLE
-========================= */
-
-.slider-container {
-    position: relative;
-    width: 80%;
-    max-width: 800px;
-    margin: 40px auto;
-    overflow: hidden;
-    border: 3px solid black;
-    border-radius: 10px;
+footer p {
+    color: #94a3b8;
+    font-size: 14px;
+    margin: 0;
+}
+.button-group {
+    margin-top: 25px;
 }
 
-.slider {
-    display: flex;
-    transition: transform 0.5s ease-in-out;
+/* ==============================
+    Index design
+================================ */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #0a0e0f;
+    color: #edeff3;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+    margin: 5px;
 }
 
-.slider img {
-    width: 100%;
-    height: 400px;
-    object-fit: cover;
+.btn:hover {
+    background-color: #e3e7e9;
+    transform: translateY(-3px);
 }
 
-/* Buttons */
-
-.prev, .next {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    background-color: rgb(17, 35, 226);
-    color: white;
-    border: none;
-    padding: 15px;
-    cursor: pointer;
-    font-size: 20px;
+.secondary-btn {
+    background-color: transparent;
+    border: 2px solid #e8edef;
+    color: #dce2e4;
 }
 
-.prev {
-    left: 10px;
+.secondary-btn:hover {
+    background-color: #f3f7f9;
+    color: #0f172a;
 }
 
-.next {
-    right: 10px;
-}
+/* ==============================
+   ACTIVITIES PAGE DESIGN
+============================== */
 
-.prev:hover, .next:hover {
-    background-color: #444;
-} 
-
-/* ============================= */
-/* MUSIC SECTION */
-/* ============================= */
-
-section {
+.activities-container{
+    min-height: 100vh;
     padding: 60px 20px;
     text-align: center;
     background: #111;
     color: white;
 }
 
-section h1 {
-    font-size: 32px;
-    margin-bottom: 10px;
-}
-
-section p {
-    color: #ccc;
+.page-title{
+    font-size: 40px;
     margin-bottom: 40px;
+    letter-spacing: 2px;
 }
 
-/* ============================= */
-/* SLIDER CONTAINER */
-/* ============================= */
-
-.slider-container {
-    position: relative;
-    width: 85%;
-    margin: auto;
-    overflow: hidden;
-}
-
-.slider {
-    display: flex;
-    transition: transform 0.6s ease-in-out;
-}
-
-/* ============================= */
-/* MUSIC BOX STYLE */
-/* ============================= */
-
-.slide {
-    min-width: 100%;
+/* wrapper */
+.activities-wrapper{
     display: flex;
     justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
 }
 
-.slide video {
-    width: 80%;
-    max-width: 700px;
-    border-radius: 20px;
-    padding: 10px;
-    background: #1c1c1c;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
-    transition: transform 0.4s ease, box-shadow 0.4s ease;
-}
-
-/* Hover Animation */
-.slide video:hover {
-    transform: scale(1.03);
-    box-shadow: 0 15px 40px rgba(255,255,255,0.2);
-}
-
-/* ============================= */
-/* BUTTON STYLE */
-/* ============================= */
-
-.prev, .next {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    background: black;
-    color: white;
-    border: 2px solid white;
-    padding: 12px 15px;
-    cursor: pointer;
-    font-size: 22px;
-    border-radius: 50%;
+/* activity box */
+.section-box{
+    background: #1e1e1e;
+    padding: 30px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
     transition: 0.3s;
 }
 
-.prev { left: 10px; }
-.next { right: 10px; }
+/* hover effect */
+.section-box:hover{
+    transform: translateY(-10px);
+}
 
-.prev:hover, .next:hover {
-    background: white;
+/* titles */
+.section-box h2{
+    margin-bottom: 20px;
+    color: #00adb5;
+}
+
+/* list */
+.section-box ul{
+    list-style: none;
+    padding: 0;
+}
+
+/* list items */
+.section-box li{
+    margin: 10px 0;
+}
+
+/* links */
+.section-box a{
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+    display: inline-block;
+    border-radius: 5px;
+    background: #333;
+    transition: 0.3s;
+}
+
+/* hover links */
+.section-box a:hover{
+    background: #00adb5;
     color: black;
 }

@@ -1,3 +1,8 @@
-<footer>
-    @ 2026 BINTECH - MAJOR IN COMPUTER AND INFORMATION TECHNOLOGY
-</footer>
+<body>
+   <main>
+      </main>
+
+   <footer>
+      <p>© 2026 BACHELOR OF INDUSTRIAL TECHNOLOGY.</p>
+   </footer>
+</body>

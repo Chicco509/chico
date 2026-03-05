@@ -3,26 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Chicco Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
 
-<!-- navigation -->
+<!-- Navigation -->
 <?php include ('includes/nav.php'); ?>
 
-<section class="profile-section">
+<main>
+    <section class="profile-section">
 
-    <img src="images/profile.jpg" alt="Profile" class="profile-pic">
+        <img src="assets/15d7ca91-6df7-40fd-8fed-49436cdb7659.jpg" 
+             alt="Chicco Profile Picture" 
+             class="profile-pic">
 
-    <h1>Welcome to My Profile</h1>
-    <p>Hello! This is my PHP profile website with multiple pages.</p>
-    <a href="about.php" class="btn">ABOUT ME</a>
+        <h1>WELCOME TO MY PROFILE</h1>
 
-</section>
+        <p>
+            Hi! I'm <strong>Chicco</strong>, an aspiring IT student passionate 
+            about web development and technology. 
+            This is my personal website where you can learn more about me, 
+            my skills, and my projects.
+        </p>
 
-<!-- footer -->
+        <div class="button-group">
+            
+            <a href="portfolio.php" class="btn secondary-btn">View Portfolio</a>
+        </div>
+
+    </section>
+</main>
+
+<!-- Footer -->
 <?php include ('includes/footer.php'); ?>
 
-</html> 
 </body>
+</html>
